@@ -1,0 +1,17 @@
+{
+  "name": "ferfar-sahayak",
+  "version": "1.0.0",
+  "description": "फेरफार सहाय्यक — Marathi workflow tool for Talathis and Circle Officers processing land-record mutations (Maharashtra)",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
