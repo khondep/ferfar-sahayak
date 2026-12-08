@@ -2,7 +2,7 @@
 
 A Marathi-first workflow tool for **Talathis** (village revenue officers) and **Circle Officers (मंडळ अधिकारी)** in Maharashtra to process **mutation entries (फेरफार नोंद)**: the step that puts a new owner's name on the 7/12 (सातबारा) land record after a sale, gift, inheritance or loan repayment.
 
-**Live demo:** `https://ferfar-sahayak.onrender.com`  
+**Live demo:** https://ferfar-sahayak.onrender.com
 **Logins:** Talathi `talathi` / `talathi@123` · Circle Officer `mandal` / `mandal@123` (also one-tap buttons on the login screen)
 
 | Overview | Case (desktop) | Case (phone) |
